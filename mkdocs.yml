@@ -73,54 +73,7 @@ nav:
   - API Reference: api/
 
 theme:
-  name: "readthedocs"
-  custom_dir: docs/.overrides
-  font:
-    text: Inter
-    code: JetBrains Mono
-  icon:
-    logo: mcp
-  favicon: favicon.svg
-  palette:
-    - media: "(prefers-color-scheme)"
-      scheme: default
-      primary: black
-      accent: black
-      toggle:
-        icon: material/lightbulb
-        name: "Switch to light mode"
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: black
-      accent: black
-      toggle:
-        icon: material/lightbulb-outline
-        name: "Switch to dark mode"
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: black
-      accent: white
-      toggle:
-        icon: material/lightbulb-auto-outline
-        name: "Switch to system preference"
-  features:
-    - search.suggest
-    - search.highlight
-    - content.tabs.link
-    - content.code.annotate
-    - content.code.copy
-    - content.code.select
-    - navigation.footer
-    - navigation.indexes
-    - navigation.instant
-    - navigation.instant.prefetch
-    - navigation.instant.progress
-    - navigation.path
-    - navigation.prune
-    - navigation.sections
-    - navigation.top
-    - navigation.tracking
-    - toc.follow
+  name: readthedocs
 
 extra_css:
   - extra.css
