@@ -73,7 +73,7 @@ nav:
   - API Reference: api/
 
 theme:
-  name: "material"
+  name: "readthedocs"
   custom_dir: docs/.overrides
   font:
     text: Inter
